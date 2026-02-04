@@ -56,3 +56,41 @@ console.log(roll.toString());
 
 
 console.log(typeof(grosurry));
+
+
+//push
+const numbers =[54,48,76,98,12,32,45,10,22];
+numbers.push(11,22,33);
+console.log(numbers);
+console.log(numbers.length);
+
+
+//pop
+
+const remove = numbers.pop();
+console.log(remove);
+
+numbers.pop();
+
+console.log(numbers);
+
+//Includes function
+
+const friend =['balam','khalam','salam','gelam','pailam'];
+const exit = friend.includes('gelam');
+console.log(exit);
+
+
+//indexOf 
+const index=friend.indexOf('salam');
+console.log(index);
+
+
+//if-else include use
+const bondu =['rahim','karim','salam','rafiq','borkot'];
+if(bondu.includes('taz')){
+    console.log("Partty")
+}
+else{
+    console.log("No Food. We are fasting");
+}
